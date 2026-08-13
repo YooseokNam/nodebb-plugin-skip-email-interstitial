@@ -1,0 +1,9 @@
+{
+  "id": "nodebb-plugin-skip-email-interstitial",
+  "name": "Skip Email Interstitial",
+  "description": "Removes the optional email step shown during registration",
+  "library": "./library.js",
+  "hooks": [
+    { "hook": "filter:register.interstitial", "method": "removeEmailInterstitial" }
+  ]
+}

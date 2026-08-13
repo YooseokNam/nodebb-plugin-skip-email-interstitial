@@ -1,0 +1,15 @@
+{
+  "name": "nodebb-plugin-skip-email-interstitial",
+  "version": "1.0.0",
+  "description": "Skips the optional email step shown during registration",
+  "main": "library.js",
+  "keywords": ["nodebb", "nodebb-plugin"],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/YooseokNam/nodebb-plugin-skip-email-interstitial.git"
+  },
+  "license": "MIT",
+  "nbbpm": {
+    "compatibility": "^4.0.0"
+  }
+}
